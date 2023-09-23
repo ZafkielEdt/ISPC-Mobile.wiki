@@ -1,1 +1,1 @@
-Enla ce a csasos de prueba(en progreso): https://docs.google.com/spreadsheets/d/1bbvWtTiNG6_zxBGKsaNsBJx_gW_c6NT7qXN-nwAnIjw/edit?usp=sharing 
+Enlace a csasos de prueba(en progreso): https://docs.google.com/spreadsheets/d/1bbvWtTiNG6_zxBGKsaNsBJx_gW_c6NT7qXN-nwAnIjw/edit?usp=sharing 
