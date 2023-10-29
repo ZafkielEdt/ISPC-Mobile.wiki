@@ -1,1 +1,1 @@
-Enlace a diagramas en PDF: https://drive.google.com/file/d/1y1HRm1LtO7zyw-0xZzuANj43tLg03zfZ/view?usp=sharing
+Enlace a diagramas en PDF: https://drive.google.com/drive/folders/1ktq3Ud73Uka39FAIKse9AjxeHymkGxQf?usp=sharing
