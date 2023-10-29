@@ -19,4 +19,5 @@
 
 ## Video Demos
 ### Sprint 1
-[Video Demo Sprint 1](* Revisión de las tareas realizadas * Selección de integrante para grabar video * Retrospectiva de lo trabajado)
+
+[Video Demo Sprint 1](https://drive.google.com/file/d/1-9rjtAr6He8hvoJzdGVIrlR35gzbJi_h/view)
