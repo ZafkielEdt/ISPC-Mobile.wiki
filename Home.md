@@ -1,5 +1,11 @@
 # Gym App Wiki
 
+## Video Demos
+### Sprint 1
+El siguiente video también se encuentra en el foro grupal al cierre del sprint 1, favor de revisar bien los comentarios.
+
+[Video Demo Sprint 1](https://drive.google.com/file/d/1-9rjtAr6He8hvoJzdGVIrlR35gzbJi_h/view)
+
 ## Integrantes
 
 > **Integrantes Cursando: 7**
@@ -16,8 +22,3 @@
 * [Pablo Duarte](https://github.com/PulpoI)
 * [Andrea Celeste Soledad Rivarola](https://github.com/CelesRivarola)
 * [Oriana Sofía Golnner](https://github.com/sofgln)
-
-## Video Demos
-### Sprint 1
-
-[Video Demo Sprint 1](https://drive.google.com/file/d/1-9rjtAr6He8hvoJzdGVIrlR35gzbJi_h/view)
