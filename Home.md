@@ -1,7 +1,6 @@
 # Gym App Wiki
 
-
-### Integrantes
+## Integrantes
 
 > **Integrantes Cursando: 7**
 
@@ -17,3 +16,7 @@
 * [Pablo Duarte](https://github.com/PulpoI)
 * [Andrea Celeste Soledad Rivarola](https://github.com/CelesRivarola)
 * [Oriana Sofía Golnner](https://github.com/sofgln)
+
+## Video Demos
+### Sprint 1
+[Video Demo Sprint 1](* Revisión de las tareas realizadas * Selección de integrante para grabar video * Retrospectiva de lo trabajado)
