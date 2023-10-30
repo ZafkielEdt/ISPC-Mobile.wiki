@@ -4,7 +4,7 @@
 ### Demo final
 [Demo final](https://drive.google.com/file/d/1dTjIG7VItNA1kEkcWkquXxokZn2HmRNO/view?usp=sharing)
 ### Sprint 1
-El siguiente video también se encuentra en el foro grupal al cierre del sprint 1, favor de revisar bien los comentarios en dicho foro.
+El siguiente video también se encuentra en el foro grupal al cierre del sprint 1.
 
 [Video Demo Sprint 1](https://drive.google.com/file/d/1-9rjtAr6He8hvoJzdGVIrlR35gzbJi_h/view)
 
