@@ -1,6 +1,8 @@
 # Gym App Wiki
 
 ## Video Demos
+### Demo final
+[Demo final](https://drive.google.com/file/d/1UNWVLwUxGLj23g7GPd5TvRj3UFazu0_E/view?usp=sharing)
 ### Sprint 1
 El siguiente video también se encuentra en el foro grupal al cierre del sprint 1, favor de revisar bien los comentarios en dicho foro.
 
@@ -8,16 +10,16 @@ El siguiente video también se encuentra en el foro grupal al cierre del sprint 
 
 ## Integrantes
 
-> **Integrantes Cursando: 7**
+> **Integrantes Cursando: 6**
 
 * [Maria Soledad Mattos](https://github.com/Sole1988) 
 * [Alan Federico Silva ](https://github.com/Federico42o)
 * [Pedro Tarrago](https://github.com/pepi1100)
 * [Medina Carolina Estefania](https://github.com/CaronlineArg)
 * [María Paula Tkaczuk](https://github.com/Pautk)
-* [Ernesto Agustin Cevasco](https://github.com/Noobuyer)
 * [Franco Lorca](https://github.com/FrancoGL)
-
+> **No hubo participación: 1**
+* [Ernesto Agustin Cevasco](https://github.com/Noobuyer)
 > **Integrantes que abandonaron: 3**
 * [Pablo Duarte](https://github.com/PulpoI)
 * [Andrea Celeste Soledad Rivarola](https://github.com/CelesRivarola)
